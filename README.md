@@ -1,4 +1,4 @@
-# ASCII Donut Family 🍩
+# ASCII Donut Family
 
 A real-time 3D ASCII art renderer for Windows, featuring multiple 3D shapes rendered with customizable ASCII characters and colors. This is just a fun little project.
 
@@ -13,7 +13,9 @@ A real-time 3D ASCII art renderer for Windows, featuring multiple 3D shapes rend
 
 ## Screenshots
 
-*(Add your screenshots here)*
+![SS](preview/1.png)
+![SS](preview/2.png)
+![SS](preview/3.png)
 
 ## Requirements
 
